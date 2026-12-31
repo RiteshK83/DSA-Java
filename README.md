@@ -8,6 +8,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiteshK83/DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RiteshK83/DSA-Java/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/RiteshK83/DSA-Java/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/RiteshK83/DSA-Java/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/RiteshK83/DSA-Java/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RiteshK83/DSA-Java/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RiteshK83/DSA-Java/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -362,6 +363,7 @@
 | [0022-generate-parentheses](https://github.com/RiteshK83/DSA-Java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RiteshK83/DSA-Java/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/RiteshK83/DSA-Java/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/RiteshK83/DSA-Java/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/RiteshK83/DSA-Java/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/RiteshK83/DSA-Java/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/RiteshK83/DSA-Java/tree/master/0076-minimum-window-substring) |
@@ -417,6 +419,7 @@
 | [0036-valid-sudoku](https://github.com/RiteshK83/DSA-Java/tree/master/0036-valid-sudoku) |
 | [0045-jump-game-ii](https://github.com/RiteshK83/DSA-Java/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/RiteshK83/DSA-Java/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/RiteshK83/DSA-Java/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/RiteshK83/DSA-Java/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/RiteshK83/DSA-Java/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/RiteshK83/DSA-Java/tree/master/0057-insert-interval) |
@@ -628,6 +631,7 @@
 | ------- |
 | [0015-3sum](https://github.com/RiteshK83/DSA-Java/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/RiteshK83/DSA-Java/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/RiteshK83/DSA-Java/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/RiteshK83/DSA-Java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/RiteshK83/DSA-Java/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/RiteshK83/DSA-Java/tree/master/0169-majority-element) |
