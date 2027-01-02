@@ -26,6 +26,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/RiteshK83/DSA-Java/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RiteshK83/DSA-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/RiteshK83/DSA-Java/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/RiteshK83/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/RiteshK83/DSA-Java/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/RiteshK83/DSA-Java/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/RiteshK83/DSA-Java/tree/master/0721-accounts-merge) |
@@ -471,6 +472,7 @@
 | [0525-contiguous-array](https://github.com/RiteshK83/DSA-Java/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RiteshK83/DSA-Java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/RiteshK83/DSA-Java/tree/master/0542-01-matrix) |
+| [0560-subarray-sum-equals-k](https://github.com/RiteshK83/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/RiteshK83/DSA-Java/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/RiteshK83/DSA-Java/tree/master/0645-set-mismatch) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/RiteshK83/DSA-Java/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -876,6 +878,7 @@
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/RiteshK83/DSA-Java/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/RiteshK83/DSA-Java/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/RiteshK83/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/RiteshK83/DSA-Java/tree/master/0713-subarray-product-less-than-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RiteshK83/DSA-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RiteshK83/DSA-Java/tree/master/1248-count-number-of-nice-subarrays) |
